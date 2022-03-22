@@ -18,3 +18,7 @@
 
 ### 1.3 Sessions
 * [1.3.1 Sessions | Axel](https://github.com/Zephelion/Team_404/wiki/1.3.1-Sessions-%7C-Axel)
+* [1.3.2 Sessions | Russell](https://github.com/Zephelion/Team_404/wiki/1.3.2-Sessions-%7C-Russell)
+* [1.3.3 Sessions | Daan](https://github.com/Zephelion/Team_404/wiki/1.3.3-Sessions-%7C-Daan)
+* [1.3.4 Sessions | Eva](https://github.com/Zephelion/Team_404/wiki/1.3.4-Sessions-%7C-Eva)
+* [1.3.5 Sessions | Sven](https://github.com/Zephelion/Team_404/wiki/1.3.5-Sessions-%7C-Sven)
