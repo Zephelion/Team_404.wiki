@@ -2,7 +2,7 @@ Welkom bij de documentatie van Team_404 over de "Fitbud" Applicatie.
 
 Team_404 bestaat uit 5 leden:
 
-1. Russell Numo
+1. <a href="https://github.com/Zephelion" target="_blank">Russell Numo</a>
 2. <a href="https://github.com/DaanDH12" target="_blank">Daan Honing</a>
 3. <a href="https://github.com/EvaZ7" target="_blank">Eva Zaadnoordijk</a>
 4. <a href="https://github.com/svendoejaaren" target="_blank">Sven Doejaaren</a>
