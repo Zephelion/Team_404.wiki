@@ -1,6 +1,6 @@
-<Naam...>
+<p align="center" id="start"><img alt="logo" src="https://i.postimg.cc/W4g1xtX3/fitness.png" width="300"></p>
 
-Wij van Team 404 hebben een matching applicatie bedacht en ontwikkeld voor mensen die fitnessen. Door gebruik te maken van ons concept kunnen deze (beginnende) sporters een vriendschap opbouwen met iemand die dezelfde doelen heeft of met iemand die juist totaal andere doelen heeft waardoor deze personen elkaar aan kunnen vullen.
+**Wij van Team 404 hebben een matching applicatie bedacht en ontwikkeld voor mensen die fitnessen. Door gebruik te maken van ons concept kunnen deze (beginnende) sporters een vriendschap opbouwen met iemand die dezelfde doelen heeft of met iemand die juist totaal andere doelen heeft waardoor deze personen elkaar aan kunnen vullen. Onze applicatie heet FitBud, een lettergreepwoord bestaande uit Fit (fitness) en Bud (buddy, Engels voor maatje).**
 
 Om te beginnen is het voor de gebruiker mogelijk om zich te registeren met een persoonlijk account. Tijdens het registreren wordt er middels een zero state aan de gebruiker gevraagd welke doelen hij/zij/het heeft. Verder is het leuk voor de gebruiker (maar vooral handig voor de andere gebruikers) om een profielfoto te uploaden en/of te wijzigen.
 
