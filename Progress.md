@@ -6,4 +6,4 @@ Naast een aantal merge-conflicts is het enige waar we verder tegen aan zijn gelo
 
 Aan het einde van het project hebben we alle branches gemerged in de main en ons project weten te deployen.
 
-![](https://i.gifer.com/3jnq.gif)
+![](https://p1.hiclipart.com/preview/916/497/186/coder-at-work-warning-coding-in-progress-logo-png-clipart.jpg)
