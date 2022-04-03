@@ -5,5 +5,3 @@ Als eerste hebben we een kopie gemaakt van de repository van de applicatie waara
 Naast een aantal merge-conflicts is het enige waar we verder tegen aan zijn gelopen, dat het pushen van de wiki een keer is fout gegeaan. Hierdoor is er een deel van de wiki overschreven en dus vervangen door blanco pagina's, een deel van het werk was dus weg. De rede hiervoor is dat er zowel lokaal als op Github zelf aan de wiki werd gewerkt.
 
 Aan het einde van het project hebben we alle branches gemerged in de main en ons project weten te deployen.
-
-![](https://p1.hiclipart.com/preview/916/497/186/coder-at-work-warning-coding-in-progress-logo-png-clipart.jpg)
