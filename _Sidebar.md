@@ -22,6 +22,7 @@
 * [Session](https://github.com/Zephelion/Team_404/wiki/session)
 
 ### Deployment 
+* [Heroku](https://github.com/Zephelion/Team_404/wiki/Deployment)
 
 ### Meta ⚙️
 * [Progress](https://github.com/Zephelion/Team_404/wiki/Progress)
