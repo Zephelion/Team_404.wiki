@@ -1,5 +1,3 @@
-# 1.3.4 Sessions | Eva
-
 ## Wat is het?
 
 Een session is een manier van data opslaan in de browser om deze vervolgens weer op te kunnen halen. Het is anders dan _local storage_ waarin de data permanent wordt opgeslagen. De data die tijdens een session wordt opgeslagen kan namelijk alleen tijdelijk, tijdens een session, gebruikt worden en zodra deze voorbij is dan is het weg.

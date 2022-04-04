@@ -18,12 +18,10 @@
 * [1.2.4 Topics Implement Unit Testing | Sven](https://github.com/Zephelion/Team_404/wiki/1.2.4-Topics_Implement-Unit-Testing-%7C-Sven)
 * [1.2.5 Topics Implement user authentication with passport.js | Russell](https://github.com/Zephelion/Team_404/wiki/1.2.5-Topics_Implement-user-authentication-with-passport.js-%7C-Russell)
 
-### 1.3 Sessions 🌐
-* [1.3.1 Sessions | Axel](https://github.com/Zephelion/Team_404/wiki/1.3.1-Sessions-%7C-Axel)
-* [1.3.2 Sessions | Russell](https://github.com/Zephelion/Team_404/wiki/1.3.2-Sessions-%7C-Russell)
-* [1.3.3 Sessions | Daan](https://github.com/Zephelion/Team_404/wiki/1.3.3-Sessions-%7C-Daan)
-* [1.3.4 Sessions | Eva](https://github.com/Zephelion/Team_404/wiki/1.3.4-Sessions-%7C-Eva)
-* [1.3.5 Sessions | Sven](https://github.com/Zephelion/Team_404/wiki/1.3.5-Sessions-%7C-Sven)
+### Session 🌐
+* [Session](https://github.com/Zephelion/Team_404/wiki/session)
+
+### Deployment 
 
 ### Meta ⚙️
 * [Progress](https://github.com/Zephelion/Team_404/wiki/Progress)
