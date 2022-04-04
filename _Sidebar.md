@@ -16,7 +16,7 @@
 * [1.2.2 Topics Work on proper error handling | Eva](https://github.com/Zephelion/Team_404/wiki/1.2.2-Topics_Work-on-proper-error-handling-%7C-Eva)
 * [1.2.3 Topics Send registration e mails with Node mailer | Daan](https://github.com/Zephelion/Team_404/wiki/1.2.3-Topics_Send-registration-emails-with-Node-mailer-%7C-Daan)
 * [1.2.4 Topics Implement Unit Testing | Sven](https://github.com/Zephelion/Team_404/wiki/1.2.4-Topics_Implement-Unit-Testing-%7C-Sven)
-* [1.2.5 Topics Implement user authentication with passport.js | Russell](https://github.com/Zephelion/Team_404/wiki/1.2.5-Topics_Implement-user-authentication-with-passport.js-%7C-Russell)
+* [1.2.5 Topics Implement Relational Database | Russell](https://github.com/Zephelion/Team_404/wiki/1.2.5-Topics_Implement-user-authentication-with-passport.js-%7C-Russell)
 
 ### Session 🌐
 * [Session](https://github.com/Zephelion/Team_404/wiki/session)
